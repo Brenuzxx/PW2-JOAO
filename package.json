@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "next dev"
   },
-  "author": "Glauber Almeida de Brito - Luis Henrique Nunes Calazans Pozenato",
+  "author": "Nicolas Breno",
   "license": "ISC",
   "dependencies": {
     "next": "15.5.4",
